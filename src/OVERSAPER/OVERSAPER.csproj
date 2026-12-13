@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>Oversaper</RootNamespace>
+    <AssemblyName>OVERSAPER</AssemblyName>
+    <ApplicationIcon>Assets\oversaper.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OVERSAPER.Core\OVERSAPER.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\oversaper.ico" />
+    <EmbeddedResource Include="Assets\cover.png" />
+    <EmbeddedResource Include="Assets\death.png" />
+    <EmbeddedResource Include="Assets\music_menu.mp3" />
+    <EmbeddedResource Include="Assets\music_death.mp3" />
+  </ItemGroup>
+
+</Project>
